@@ -21587,5 +21587,54 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 454,
+    "datetime": "2026-11-23 06:19",
+    "date": "2026-11-23",
+    "asset": "BTC",
+    "symbol": "BTCUSDT",
+    "direction": "LONG",
+    "signal": "BUY",
+    "score": 86,
+    "score_pct": 57.3,
+    "signal_strength": "GOOD",
+    "kill_zone": "DEAD",
+    "phase_scores": {
+      "smc_structure": 60,
+      "ict_crypto_filters": 20,
+      "pa_boosters": 6
+    },
+    "must_have_checklist": {
+      "bos_or_choch_4h": true,
+      "order_block_valid": true,
+      "liquidity_sweep": true,
+      "inside_kill_zone": false
+    },
+    "entry": 61583.88,
+    "t1": 64355.16,
+    "target": 66202.68,
+    "sl": 60660.12,
+    "rr": 5.0,
+    "sl_pct": 1.5,
+    "rsi": 62.3,
+    "vwap": 60639.76,
+    "vol_ratio": 0.9,
+    "reasons": [
+      "BOS confirmed 4H (LONG)",
+      "Unmitigated OB 60516.92\u201361022.20",
+      "Liquidity sweep at 60488.20",
+      "Kill Zone DEAD active (+0pts)",
+      "Funding 0.000% \u2014 favourable for longs",
+      "FVG 61396.35\u201361521.21",
+      "Fear & Greed 11 \u2014 EXTREME (caution)",
+      "Weekly candle structure is bullish",
+      "RSI 62 \u2014 ideal zone",
+      "CAUTION: Unfilled CME gap below entry"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
