@@ -21636,5 +21636,55 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 455,
+    "datetime": "2026-11-24 15:08",
+    "date": "2026-11-24",
+    "asset": "BTC",
+    "symbol": "BTCUSDT",
+    "direction": "SHORT",
+    "signal": "SELL",
+    "score": 100,
+    "score_pct": 66.7,
+    "signal_strength": "EXCELLENT",
+    "kill_zone": "NIGHT",
+    "phase_scores": {
+      "smc_structure": 60,
+      "ict_crypto_filters": 12,
+      "pa_boosters": 28
+    },
+    "must_have_checklist": {
+      "bos_or_choch_4h": true,
+      "order_block_valid": true,
+      "liquidity_sweep": true,
+      "inside_kill_zone": false
+    },
+    "entry": 59894.56,
+    "t1": 57569.41,
+    "target": 56019.31,
+    "sl": 60669.61,
+    "rr": 5.0,
+    "sl_pct": 1.294,
+    "rsi": 44.2,
+    "vwap": 60402.02,
+    "vol_ratio": 0.0,
+    "reasons": [
+      "CHOCH confirmed 4H (SHORT)",
+      "Unmitigated OB 59701.46\u201360389.49",
+      "Liquidity sweep at 60392.39",
+      "Kill Zone NIGHT active (+0pts)",
+      "FVG 60323.00\u201360985.94",
+      "Fear & Greed 11 \u2014 EXTREME (caution)",
+      "Strong rejection at 4H OB (1H candle)",
+      "15min LH+LL aligns with 4H bearish bias",
+      "Round number $60,000",
+      "Weekly candle structure is bearish",
+      "RSI 44 \u2014 ideal zone"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
