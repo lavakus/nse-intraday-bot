@@ -21883,7 +21883,7 @@
       "Tight OR \u20b91.5 \u2014 clean structure"
     ],
     "status": "OPEN",
-    "exit_price": 227.6199951171875,
+    "exit_price": 224.75,
     "pnl_pts": null,
     "pnl_pct": null
   },
@@ -22121,9 +22121,9 @@
       "RSI 56 \u2014 ideal long zone (40\u201365)",
       "PDH \u20b91652.2 \u2014 clear T2 target"
     ],
-    "status": "OPEN",
-    "exit_price": 1635.4000244140625,
-    "pnl_pts": null,
-    "pnl_pct": null
+    "status": "TARGET HIT",
+    "exit_price": 1861.9000244140625,
+    "pnl_pts": 236.5,
+    "pnl_pct": 14.55
   }
 ]
