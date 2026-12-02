@@ -21882,10 +21882,10 @@
       "5min HH+HL structure aligns with LONG",
       "Tight OR \u20b91.5 \u2014 clean structure"
     ],
-    "status": "OPEN",
-    "exit_price": 224.75,
-    "pnl_pts": null,
-    "pnl_pct": null
+    "status": "SL HIT",
+    "exit_price": 221.75,
+    "pnl_pts": -3.82,
+    "pnl_pct": -1.69
   },
   {
     "id": 454,
@@ -22125,5 +22125,53 @@
     "exit_price": 1861.9000244140625,
     "pnl_pts": 236.5,
     "pnl_pct": 14.55
+  },
+  {
+    "id": 459,
+    "datetime": "2026-12-02 05:12",
+    "date": "2026-12-02",
+    "asset": "ONGC",
+    "symbol": "ONGC",
+    "direction": "SHORT",
+    "signal": "SELL",
+    "score": 80,
+    "score_pct": 53.3,
+    "signal_strength": "WEAK",
+    "kill_zone": "DEAD",
+    "phase_scores": {
+      "setup_quality": 35,
+      "trend_filters": 35,
+      "entry_quality": 0,
+      "boosters": 10
+    },
+    "must_have_checklist": {
+      "setup_detected": true,
+      "vwap_aligned": true,
+      "volume_confirmed": true,
+      "inside_kill_zone": false,
+      "rr_valid": true
+    },
+    "entry": 221.7,
+    "t1": 219.27,
+    "target": 216.84,
+    "sl": 223.32,
+    "rr": 3.0,
+    "sl_pct": 0.73,
+    "rsi": 6.3,
+    "vwap": 222.84,
+    "vol_ratio": 1.7,
+    "reasons": [
+      "Setup: ORB (SHORT)  Vol=1.7x",
+      "Price below VWAP \u20b9222.8",
+      "Below OR Low \u20b9223.1",
+      "Volume spike 1.7x average",
+      "Kill Zone: DEAD (+0 pts)",
+      "RSI 6 extreme \u2014 use caution",
+      "5min LH+LL structure aligns with SHORT"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
