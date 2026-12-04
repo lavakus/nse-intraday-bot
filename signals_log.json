@@ -22170,7 +22170,7 @@
       "5min LH+LL structure aligns with SHORT"
     ],
     "status": "OPEN",
-    "exit_price": null,
+    "exit_price": 221.75,
     "pnl_pts": null,
     "pnl_pct": null
   },
@@ -22219,7 +22219,7 @@
       "Tight OR \u20b92.8 \u2014 clean structure"
     ],
     "status": "OPEN",
-    "exit_price": null,
+    "exit_price": 389.1499938964844,
     "pnl_pts": null,
     "pnl_pct": null
   },
@@ -22267,10 +22267,10 @@
       "PDL \u20b9850.1 \u2014 clear T2 target",
       "Tight OR \u20b98.6 \u2014 clean structure"
     ],
-    "status": "OPEN",
-    "exit_price": null,
-    "pnl_pts": null,
-    "pnl_pct": null
+    "status": "SL HIT",
+    "exit_price": 864.0,
+    "pnl_pts": -2.1,
+    "pnl_pct": -0.24
   },
   {
     "id": 462,
@@ -22317,10 +22317,10 @@
       "5min LH+LL structure aligns with SHORT",
       "Tight OR \u20b913.7 \u2014 clean structure"
     ],
-    "status": "OPEN",
-    "exit_price": null,
-    "pnl_pts": null,
-    "pnl_pct": null
+    "status": "SL HIT",
+    "exit_price": 1658.0,
+    "pnl_pts": -17.4,
+    "pnl_pct": -1.06
   },
   {
     "id": 463,
@@ -22365,10 +22365,10 @@
       "RSI 55 \u2014 ideal short zone (35\u201360)",
       "Tight OR \u20b98.7 \u2014 clean structure"
     ],
-    "status": "OPEN",
-    "exit_price": null,
-    "pnl_pts": null,
-    "pnl_pct": null
+    "status": "TARGET HIT",
+    "exit_price": 1324.699951171875,
+    "pnl_pts": 15.1,
+    "pnl_pct": 1.13
   },
   {
     "id": 464,
@@ -22414,7 +22414,7 @@
       "5min HH+HL structure aligns with LONG"
     ],
     "status": "OPEN",
-    "exit_price": null,
+    "exit_price": 2049.60009765625,
     "pnl_pts": null,
     "pnl_pct": null
   }
