@@ -22467,5 +22467,103 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 466,
+    "datetime": "2026-12-15 05:59",
+    "date": "2026-12-15",
+    "asset": "BAJFINANCE",
+    "symbol": "BAJFINANCE",
+    "direction": "SHORT",
+    "signal": "SELL",
+    "score": 100,
+    "score_pct": 66.7,
+    "signal_strength": "GOOD",
+    "kill_zone": "KZ2",
+    "phase_scores": {
+      "setup_quality": 35,
+      "trend_filters": 35,
+      "entry_quality": 25,
+      "boosters": 5
+    },
+    "must_have_checklist": {
+      "setup_detected": true,
+      "vwap_aligned": true,
+      "volume_confirmed": true,
+      "inside_kill_zone": true,
+      "rr_valid": true
+    },
+    "entry": 1096.6,
+    "t1": 1083.25,
+    "target": 1069.9,
+    "sl": 1105.5,
+    "rr": 3.0,
+    "sl_pct": 0.81,
+    "rsi": 51.7,
+    "vwap": 1099.67,
+    "vol_ratio": 1.54,
+    "reasons": [
+      "Setup: ORB (SHORT)  Vol=1.5x",
+      "Price below VWAP \u20b91099.7",
+      "Below OR Low \u20b91104.4",
+      "Volume spike 1.5x average",
+      "Kill Zone: KZ2 (+10 pts)",
+      "RSI 52 \u2014 ideal short zone (35\u201360)",
+      "PDL \u20b91091.5 \u2014 clear T2 target",
+      "Tight OR \u20b96.5 \u2014 clean structure"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
+  },
+  {
+    "id": 467,
+    "datetime": "2026-12-15 05:59",
+    "date": "2026-12-15",
+    "asset": "INFY",
+    "symbol": "INFY",
+    "direction": "LONG",
+    "signal": "BUY",
+    "score": 97,
+    "score_pct": 64.7,
+    "signal_strength": "GOOD",
+    "kill_zone": "KZ2",
+    "phase_scores": {
+      "setup_quality": 35,
+      "trend_filters": 35,
+      "entry_quality": 17,
+      "boosters": 10
+    },
+    "must_have_checklist": {
+      "setup_detected": true,
+      "vwap_aligned": true,
+      "volume_confirmed": true,
+      "inside_kill_zone": true,
+      "rr_valid": true
+    },
+    "entry": 1185.0,
+    "t1": 1191.27,
+    "target": 1205.7,
+    "sl": 1180.82,
+    "rr": 4.95,
+    "sl_pct": 0.35,
+    "rsi": 81.0,
+    "vwap": 1174.14,
+    "vol_ratio": 1.79,
+    "reasons": [
+      "Setup: ORB (LONG)  Vol=1.8x",
+      "Price above VWAP \u20b91174.1",
+      "Above OR High \u20b91184.0",
+      "Volume spike 1.8x average",
+      "Kill Zone: KZ2 (+10 pts)",
+      "RSI 81 extreme \u2014 use caution",
+      "PDH \u20b91205.7 \u2014 clear T2 target",
+      "5min HH+HL structure aligns with LONG"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
