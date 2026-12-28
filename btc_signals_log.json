@@ -22173,5 +22173,53 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 466,
+    "datetime": "2026-12-28 09:39",
+    "date": "2026-12-28",
+    "asset": "BTC",
+    "symbol": "BTCUSDT",
+    "direction": "SHORT",
+    "signal": "SELL",
+    "score": 98,
+    "score_pct": 65.3,
+    "signal_strength": "GOOD",
+    "kill_zone": "KZ-L",
+    "phase_scores": {
+      "smc_structure": 60,
+      "ict_crypto_filters": 27,
+      "pa_boosters": 11
+    },
+    "must_have_checklist": {
+      "bos_or_choch_4h": true,
+      "order_block_valid": true,
+      "liquidity_sweep": true,
+      "inside_kill_zone": true
+    },
+    "entry": 48302.67,
+    "t1": 48129.81,
+    "target": 48014.57,
+    "sl": 48360.29,
+    "rr": 5.0,
+    "sl_pct": 0.119,
+    "rsi": 49.7,
+    "vwap": 48287.83,
+    "vol_ratio": 2.3,
+    "reasons": [
+      "CHOCH confirmed 4H (SHORT)",
+      "Unmitigated OB 47956.50\u201348173.90",
+      "Liquidity sweep at 48366.04",
+      "Kill Zone KZ-L active (+15pts)",
+      "FVG 48586.63\u201348707.91",
+      "Fear & Greed 13 \u2014 EXTREME (caution)",
+      "Volume 2.3x spike at reaction zone",
+      "Weekly candle structure is bearish",
+      "RSI 50 \u2014 ideal zone"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
