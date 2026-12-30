@@ -22221,5 +22221,55 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 467,
+    "datetime": "2026-12-30 22:19",
+    "date": "2026-12-30",
+    "asset": "BTC",
+    "symbol": "BTCUSDT",
+    "direction": "LONG",
+    "signal": "BUY",
+    "score": 105,
+    "score_pct": 70.0,
+    "signal_strength": "EXCELLENT",
+    "kill_zone": "NIGHT",
+    "phase_scores": {
+      "smc_structure": 60,
+      "ict_crypto_filters": 20,
+      "pa_boosters": 25
+    },
+    "must_have_checklist": {
+      "bos_or_choch_4h": true,
+      "order_block_valid": true,
+      "liquidity_sweep": true,
+      "inside_kill_zone": false
+    },
+    "entry": 49665.12,
+    "t1": 51900.06,
+    "target": 53390.02,
+    "sl": 48920.14,
+    "rr": 5.0,
+    "sl_pct": 1.5,
+    "rsi": 74.0,
+    "vwap": 48963.38,
+    "vol_ratio": 2.8,
+    "reasons": [
+      "CHOCH confirmed 4H (LONG)",
+      "Unmitigated OB 48263.62\u201349070.64",
+      "Liquidity sweep at 48185.75",
+      "Kill Zone NIGHT active (+0pts)",
+      "Funding 0.000% \u2014 favourable for longs",
+      "FVG 48414.69\u201348760.11",
+      "Fear & Greed 10 \u2014 EXTREME (caution)",
+      "Strong rejection at 4H OB (1H candle)",
+      "15min HH+HL aligns with 4H bullish bias",
+      "Volume 2.8x spike at reaction zone",
+      "Weekly candle structure is bullish"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
