@@ -22415,5 +22415,51 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 471,
+    "datetime": "2027-01-01 21:36",
+    "date": "2027-01-01",
+    "asset": "BTC",
+    "symbol": "BTCUSDT",
+    "direction": "SHORT",
+    "signal": "SELL",
+    "score": 82,
+    "score_pct": 54.7,
+    "signal_strength": "GOOD",
+    "kill_zone": "NIGHT",
+    "phase_scores": {
+      "smc_structure": 60,
+      "ict_crypto_filters": 12,
+      "pa_boosters": 10
+    },
+    "must_have_checklist": {
+      "bos_or_choch_4h": true,
+      "order_block_valid": true,
+      "liquidity_sweep": true,
+      "inside_kill_zone": false
+    },
+    "entry": 48043.06,
+    "t1": 45881.11,
+    "target": 44439.81,
+    "sl": 48763.71,
+    "rr": 5.0,
+    "sl_pct": 1.5,
+    "rsi": 25.3,
+    "vwap": 49227.12,
+    "vol_ratio": 0.9,
+    "reasons": [
+      "BOS confirmed 4H (SHORT)",
+      "Unmitigated OB 48919.93\u201348944.13",
+      "Liquidity sweep at 49181.32",
+      "Kill Zone NIGHT active (+0pts)",
+      "FVG 48801.33\u201348888.56",
+      "15min LH+LL aligns with 4H bearish bias",
+      "Weekly candle structure is bearish"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
