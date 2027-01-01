@@ -22367,5 +22367,53 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 470,
+    "datetime": "2027-01-01 14:39",
+    "date": "2027-01-01",
+    "asset": "BTC",
+    "symbol": "BTCUSDT",
+    "direction": "SHORT",
+    "signal": "SELL",
+    "score": 112,
+    "score_pct": 74.7,
+    "signal_strength": "EXCELLENT",
+    "kill_zone": "KZ-NY",
+    "phase_scores": {
+      "smc_structure": 60,
+      "ict_crypto_filters": 27,
+      "pa_boosters": 25
+    },
+    "must_have_checklist": {
+      "bos_or_choch_4h": true,
+      "order_block_valid": true,
+      "liquidity_sweep": true,
+      "inside_kill_zone": true
+    },
+    "entry": 48798.63,
+    "t1": 46602.69,
+    "target": 45138.73,
+    "sl": 49530.61,
+    "rr": 5.0,
+    "sl_pct": 1.5,
+    "rsi": 26.4,
+    "vwap": 49245.07,
+    "vol_ratio": 2.9,
+    "reasons": [
+      "BOS confirmed 4H (SHORT)",
+      "Unmitigated OB 49313.29\u201349515.31",
+      "Liquidity sweep at 49181.32",
+      "Kill Zone KZ-NY active (+15pts)",
+      "FVG 49155.63\u201349331.28",
+      "Strong rejection at 4H OB (1H candle)",
+      "15min LH+LL aligns with 4H bearish bias",
+      "Volume 2.9x spike at reaction zone",
+      "Weekly candle structure is bearish"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
