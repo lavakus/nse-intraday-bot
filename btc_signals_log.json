@@ -22461,5 +22461,52 @@
     "exit_price": null,
     "pnl_pts": null,
     "pnl_pct": null
+  },
+  {
+    "id": 472,
+    "datetime": "2027-01-02 09:31",
+    "date": "2027-01-02",
+    "asset": "BTC",
+    "symbol": "BTCUSDT",
+    "direction": "SHORT",
+    "signal": "SELL",
+    "score": 93,
+    "score_pct": 62.0,
+    "signal_strength": "GOOD",
+    "kill_zone": "KZ-L",
+    "phase_scores": {
+      "smc_structure": 60,
+      "ict_crypto_filters": 27,
+      "pa_boosters": 6
+    },
+    "must_have_checklist": {
+      "bos_or_choch_4h": true,
+      "order_block_valid": true,
+      "liquidity_sweep": true,
+      "inside_kill_zone": true
+    },
+    "entry": 46956.63,
+    "t1": 46809.48,
+    "target": 46711.38,
+    "sl": 47005.68,
+    "rr": 5.0,
+    "sl_pct": 0.104,
+    "rsi": 48.1,
+    "vwap": 48961.92,
+    "vol_ratio": 0.0,
+    "reasons": [
+      "CHOCH confirmed 4H (SHORT)",
+      "Unmitigated OB 46725.28\u201346893.50",
+      "Liquidity sweep at 46988.24",
+      "Kill Zone KZ-L active (+15pts)",
+      "FVG 47032.48\u201347077.42",
+      "Fear & Greed 12 \u2014 EXTREME (caution)",
+      "Weekly candle structure is bearish",
+      "RSI 48 \u2014 ideal zone"
+    ],
+    "status": "OPEN",
+    "exit_price": null,
+    "pnl_pts": null,
+    "pnl_pct": null
   }
 ]
